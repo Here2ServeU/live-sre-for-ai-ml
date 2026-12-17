@@ -14,6 +14,18 @@ Missed a session or want to watch it again? Recordings are added here after each
 |---|---|
 | _Coming after the first session_ | |
 
+## Prerequisites: set up your computer
+
+No IT experience needed. Before you start, watch the setup video for your computer.
+It installs Git, Python and VS Code, one click at a time.
+
+| Your computer | Video | Length |
+|---|---|---|
+| Mac | [How to Install Git, Python and Visual Studio Code on Mac](https://www.youtube.com/watch?v=8ZIiXg4XOY0) | about 16 min |
+| Windows | [How to Install Git, Python and Visual Studio Code on Windows](https://www.youtube.com/watch?v=f091sbQSv7I) | about 28 min |
+
+More setup videos: [youtube.com/@BuildWithEmmanuelN](https://www.youtube.com/@BuildWithEmmanuelN).
+
 ## Set up your lab (do this before you join)
 
 Want to code along? Follow **[SETUP.md](SETUP.md)**. It takes about 15 minutes, once, and works on any computer (or right in your browser with GitHub Codespaces).
